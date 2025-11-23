@@ -1,0 +1,5 @@
+0
+1
+2
+3
+p dseg Decomposable Multigroup Segregation Indices Use dseg With STATA 19
