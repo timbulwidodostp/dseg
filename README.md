@@ -1,6 +1,8 @@
 # dseg
 Decomposable Multigroup Segregation Indices Use dseg With STATA 19
 
+https://www.youtube.com/watch?v=hnrvvN_ddJM
+
 Olah Data Semarang
 
 WA : +6285227746673 (085227746673)
